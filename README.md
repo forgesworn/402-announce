@@ -21,6 +21,8 @@ Announce HTTP 402 services on Nostr for decentralised discovery. Supports both L
 
 Publishes **kind 31402** parameterised replaceable events so that AI agents (and any Nostr client) can discover paid APIs without a central registry.
 
+**Needs:** Node.js 18+. Nostr relays and a Nostr secret key to publish with announceService; the key-free storage builders need neither. No money, no Lightning.
+
 **[Live Dashboard](https://402.pub)** — see every service announcing on the network right now.
 
 ## How it works
